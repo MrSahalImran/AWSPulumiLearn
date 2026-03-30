@@ -1,0 +1,7 @@
+name: lab1
+description: first pulumi program in go
+runtime: go
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: aws-go
